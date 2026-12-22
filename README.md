@@ -10,9 +10,13 @@ Manage environment variables in a local encrypted vault. Compare Development, St
 
 > Unsigned installer. Verify SHA-256 against the release checksum. Automatic updates are disabled in this build.
 
-**Support DotLock** · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
-
 [Releases](https://github.com/SeOne-Labs/dotlock/releases) · [Security](SECURITY.md) · [SeOne Labs](https://github.com/SeOne-Labs)
+
+## Sponsor DotLock
+
+[![Saweria](https://img.shields.io/badge/Saweria-FFB627?style=for-the-badge&logoColor=black)](https://saweria.co/xseone) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/xseone)
+
+[Donate via Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
 
 ## Quick start
 

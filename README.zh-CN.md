@@ -10,9 +10,13 @@
 
 > 安装程序未签名。请与发布页的 SHA-256 校验值核对。此版本未启用自动更新。
 
-**支持 DotLock** · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
-
 [Releases](https://github.com/SeOne-Labs/dotlock/releases) · [Security](SECURITY.md) · [SeOne Labs](https://github.com/SeOne-Labs)
+
+## 赞助 DotLock
+
+[![Saweria](https://img.shields.io/badge/Saweria-FFB627?style=for-the-badge&logoColor=black)](https://saweria.co/xseone) [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/xseone)
+
+[通过 Saweria 捐赠](https://saweria.co/xseone) · [请我喝杯咖啡](https://buymeacoffee.com/xseone)
 
 ## 快速入门
 
