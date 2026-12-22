@@ -6,7 +6,11 @@
 
 在本地加密保险库中管理环境变量。先比较开发、预发布和生产环境，再复制选定的变量。
 
-> 此仓库提供公开文档。安装包尚未发布。Windows x64 已在本地构建，macOS 和 Linux 尚未验证。
+**[下载 Windows x64 版 · v0.5.0](https://github.com/SeOne-Labs/dotlock/releases/download/v0.5.0/DotLock_0.5.0_x64-setup.exe)**
+
+> 安装程序未签名。请与发布页的 SHA-256 校验值核对。此版本未启用自动更新。
+
+**支持 DotLock** · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
 
 [Releases](https://github.com/SeOne-Labs/dotlock/releases) · [Security](SECURITY.md) · [SeOne Labs](https://github.com/SeOne-Labs)
 
@@ -58,7 +62,3 @@ dotlock run --project Demo --env development -- node server.js
 `list_keys` · `missing_keys`
 
 工具读取静态列表。重命名变量后请重新导出。切勿向 MCP 提供保险库或 .env 文件。变量名可能泄露项目细节。
-
----
-
-[GitHub](https://github.com/SeOne-Labs) · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)

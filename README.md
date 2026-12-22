@@ -6,7 +6,11 @@
 
 Manage environment variables in a local encrypted vault. Compare Development, Staging and Production before copying selected keys.
 
-> Public documentation only. No installer has been published yet. Windows x64 has been built locally. macOS and Linux are unverified.
+**[Download for Windows x64 · v0.5.0](https://github.com/SeOne-Labs/dotlock/releases/download/v0.5.0/DotLock_0.5.0_x64-setup.exe)**
+
+> Unsigned installer. Verify SHA-256 against the release checksum. Automatic updates are disabled in this build.
+
+**Support DotLock** · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
 
 [Releases](https://github.com/SeOne-Labs/dotlock/releases) · [Security](SECURITY.md) · [SeOne Labs](https://github.com/SeOne-Labs)
 
@@ -58,7 +62,3 @@ Choose **Export schema** and save the JSON array of names as schema.json. Review
 `list_keys` · `missing_keys`
 
 The tools read a static list. Export again after renaming keys. Never pass a vault or .env file to MCP. Key names may disclose project details.
-
----
-
-[GitHub](https://github.com/SeOne-Labs) · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)

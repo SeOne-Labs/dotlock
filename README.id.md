@@ -6,7 +6,11 @@
 
 Kelola variabel environment di vault lokal terenkripsi. Bandingkan Development, Staging, dan Production sebelum menyalin variabel pilihan.
 
-> Repositori dokumentasi publik. Installer belum diterbitkan. Build lokal Windows x64 berhasil. macOS dan Linux belum diuji.
+**[Unduh untuk Windows x64 · v0.5.0](https://github.com/SeOne-Labs/dotlock/releases/download/v0.5.0/DotLock_0.5.0_x64-setup.exe)**
+
+> Installer belum ditandatangani. Cocokkan SHA-256 dengan checksum di halaman rilis. Pembaruan otomatis belum aktif di versi ini.
+
+**Dukung DotLock** · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
 
 [Releases](https://github.com/SeOne-Labs/dotlock/releases) · [Security](SECURITY.md) · [SeOne Labs](https://github.com/SeOne-Labs)
 
@@ -58,7 +62,3 @@ Pilih **Export schema** dan simpan daftar nama dalam format JSON sebagai schema.
 `list_keys` · `missing_keys`
 
 Alat ini membaca daftar statis. Ekspor ulang setelah mengganti nama variabel. Jangan berikan vault atau file .env ke MCP. Nama variabel bisa mengungkap detail proyek.
-
----
-
-[GitHub](https://github.com/SeOne-Labs) · [Saweria](https://saweria.co/xseone) · [Buy Me a Coffee](https://buymeacoffee.com/xseone)
